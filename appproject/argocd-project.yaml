@@ -222,8 +222,6 @@ spec:
     - group: "*"
       kind: "*"
   namespaceResourceBlacklist:
-    - group: "networking.k8s.io"
-      kind: "NetworkPolicy"
     - group: ""
       kind: "ResourceQuota"
     - group: ""
