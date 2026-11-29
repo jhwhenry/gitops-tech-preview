@@ -233,7 +233,7 @@ globalOptions:
   fileStorageClass: ${STG_CLASS_FILE}
   blockStorageClass: ${STG_CLASS_BLOCK}
   # Image pull configuration
-  imagePullPrefix: ${PRIVATE_REGISTRY_LOCATION}
+  imagePullPrefix: ${IMAGE_PULL_PREFIX}
   imagePullSecret: ${IMAGE_PULL_SECRET}
   # Installation control
   upgrade: false
