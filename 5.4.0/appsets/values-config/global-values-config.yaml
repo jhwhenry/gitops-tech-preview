@@ -5,17 +5,24 @@ global:
   crAdoption: false
   releaseVersion: 5.4.0
   components:
-    - platform-config
-    - ccs
+    - zen
     - cpd_platform
-    - opencontent_opensearch
+    - opencontent_rabbitmq
+    - analyticsengine
     - cpfs
+    - ccs
+    - opencontent_opensearch
+    - data_governor
     - ibm_pg_operator
+    - watsonx_orchestrate
+    - platform-config
+    - watson_assistant
+    - ibm_redis_cp
+    - watsonx_ai_ifm
+    - watson_gateway
     - postgresql
     - ibm_usage_metering
-    - datastage_ent_plus
-    - ws_pipelines
-    - zen
+    - watsonx_data
 
   # namespaces
   operatorNamespace: cpd-operators
